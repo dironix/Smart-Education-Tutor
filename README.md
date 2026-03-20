@@ -1,0 +1,2 @@
+# Smart-Education-Tutor
+This problem involves building a low-cost AI tutoring system for students in rural India, where internet and computing resources are limited. The system should ingest entire textbooks and answer questions efficiently without reprocessing the full content each time. It must reduce data usage, latency, and API costs compared to traditional RAG systems while still providing accurate, curriculum-based responses.
